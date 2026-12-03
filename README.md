@@ -1,59 +1,59 @@
 # Image-popularity-prediction
-This folder contains the source codes required to run the thesis associated
-with it.
+This folder contains the source codes required to run the thesis associated  
+with it.  
 
-This folder includes Python scripts and Jupyter notebooks that were used 
-for the research.
+This folder includes Python scripts and Jupyter notebooks that were used   
+for the research.  
 
-baseline_model_support.py: Python script for supporting (by extracting visual 
-                       features) the baseline model.
+baseline_model_support.py: Python script for supporting (by extracting visual   
+                       features) the baseline model.  
 
-baseline_model_deep.py: Python script for defining, training, and evaluating 
-                      the baseline deep learning model.
+baseline_model_deep.py: Python script for defining, training, and evaluating   
+                      the baseline deep learning model.  
 
-my_model.py: Python script for defining, training, and evaluating the enhanced 
-            model described in the thesis.
+my_model.py: Python script for defining, training, and evaluating the enhanced   
+            model described in the thesis.  
 
-language_model.py: Python script for the embeddings from language model 
-			 used in the research.
+language_model.py: Python script for the embeddings from language model   
+			 used in the research.  
 
-combined_dataset_model.py: Python script for the combined model that uses 
-				   both datasets (earth and pics).
+combined_dataset_model.py: Python script for the combined model that uses   
+				   both datasets (earth and pics).  
+ 
+data_scraping.ipynb: Jupyter notebook detailing the data collection process   
+				from the respective sources.  
 
-data_scraping.ipynb: Jupyter notebook detailing the data collection process 
-				from the respective sources.
+performance_of_18_models.py: Python script for comparing and analyzing the   
+				performance of the 18 models used in this research.  
 
-performance_of_18_models.py: Python script for comparing and analyzing the 
-				performance of the 18 models used in this research.
-
-featureExtract56.mat: MATLAB file used for feature extraction, particularly 
-				color entropy. Additional .mat files support this.
-
-
-Raw data: earth.csv and pics.csv.
-
-Processed data: earth_final_model.csv and pics_final_model.csv, 
-these are the datasets after preprocessing and feature extraction stages.
+featureExtract56.mat: MATLAB file used for feature extraction, particularly   
+				color entropy. Additional .mat files support this.  
 
 
-Requirements:
-Python IDE
-jupyter notebook
+Raw data: earth.csv and pics.csv.  
 
-This study used the following setup:
-Hardware
-Operating system - Windows 11 Home 64-bit
-Processor - Intel i7-9750H
-RAM - 16 GB
-GPU - NVIDIA GeForce RTX 2070
-
-Software
-IDE - Visual Studio, Code - editor - Visual studio code
-Language - Python 3.9.2
-Tensorflow gpu - 2.9.0
-CUDA - 11.8, CuDnn - 8.6
+Processed data: earth_final_model.csv and pics_final_model.csv,   
+these are the datasets after preprocessing and feature extraction stages.  
 
 
-Note
-This is my masters thesis for Charles university.
-The posted thesis can be found here: http://hdl.handle.net/20.500.11956/192561
+Requirements:  
+Python IDE  
+jupyter notebook  
+
+This study used the following setup:  
+Hardware  
+Operating system - Windows 11 Home 64-bit  
+Processor - Intel i7-9750H  
+RAM - 16 GB  
+GPU - NVIDIA GeForce RTX 2070  
+
+Software  
+IDE - Visual Studio, Code - editor - Visual studio code  
+Language - Python 3.9.2  
+Tensorflow gpu - 2.9.0  
+CUDA - 11.8, CuDnn - 8.6  
+
+
+Note  
+This is my masters thesis for Charles university.  
+The posted thesis can be found here: http://hdl.handle.net/20.500.11956/192561  
