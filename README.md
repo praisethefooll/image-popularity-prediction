@@ -1,2 +1,2 @@
-# image-popularity-prediction
+# Image-popularity-prediction
 My masters thesis
